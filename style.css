@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #dffff1;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  /*background: #f5f0f0;*/
+  background-image: url("pozadina.jpeg");
+  background-size: cover;
+  background-position: center;
+
+  padding: 60px;
+  border-radius: 30px;
+  text-align: center;
+  width: 700px;
+  min-height: 360px;
+  position: relative;
+}
+
+.buttons {
+  margin-top: 40px;
+  position: relative;
+  height: 160px;
+}
+
+button {
+  border: none;
+  padding: 15px 30px;
+  font-size: 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  position: absolute;
+}
+
+#yes {
+  background: #ff4d6d;
+  color: white;
+  left: 50px;
+}
+
+#no {
+  background: #eeeeee;
+  right: 50px;
+}
+
+.hint {
+  margin-top: 60px;
+  font-size: 14px;
+  color: #555;
+}
+
+.main-img {
+  width: 200px;
+  margin-bottom: 20px;
+}
+
+.result-img {
+  width: 250px;
+  margin-top: 15px;
+}
+
+.hidden {
+  display: none;
+}
+
+#result h2 {
+  color: #fd3b5f;
+  margin-top: 30px;
+}
+
+/* vizualno pokaži da je gumb "Da" onesposobljen */
+#yes:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ZAKLJUČAJ veličinu gumba "Ne" */
+#no {
+  width: 80px;
+  height: 44px;
+  transform: none !important;
+  transition: left 0.25s ease, top 0.25s ease;
+}
+
+/* SPRIJEČI bilo kakvo povećavanje na hover */
+#no:hover {
+  transform: none;
+}
+
+/*h1 {
+  font-family: 'Quintessential', cursive;
+}
+
+h1 {
+  font-family: "Alex Brush", cursive;
+  font-weight: 570;
+  font-style: normal;   
+  font-size: 46px;
+
+}
+
+h2 {
+  font-family: "Alex Brush", cursive;
+  font-weight: 570;
+  font-style: normal;
+}
+*/
+h1 {
+  font-family: "Agbalumo", system-ui;
+  font-weight: 300;
+  font-style: normal;
+}
+
+h2 {
+  font-family: "Agbalumo", system-ui;
+  font-weight: 300;
+  font-style: normal;
+}
